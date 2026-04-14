@@ -1,0 +1,88 @@
+SEO Implementation Summary for Abedeen Academy Website
+
+This document summarizes the SEO enhancements applied to the website. Each page has been updated with a unique, descriptive title, a compelling meta description, relevant keywords, and Open Graph / Twitter card tags for social media sharing.
+
+1. index.html (Home Page)
+   - Title: Abedeen Academy | Leading Islamic International School in Cyberjaya
+   - Description: Abedeen Academy offers world-class Islamic International and Private education in Cyberjaya. Nurturing World Leaders through Cambridge & Malaysian curricula.
+   - Keywords: Islamic International School, Private School Cyberjaya, Cambridge Curriculum, Malaysian Curriculum, Islamic Education Malaysia
+
+2. about.html (About Us)
+   - Title: About Us | Abedeen Academy - Islamic International School
+   - Description: Learn about Abedeen Academy's mission to develop world leaders. Discover our history, vision, and commitment to Islamic values and academic excellence.
+   - Keywords: About Abedeen Academy, Islamic School Mission, School Vision, Education Philosophy, Cyberjaya School History
+
+3. admission.html (Admissions)
+   - Title: Admissions - Join Abedeen Academy | International & Private School
+   - Description: Join Abedeen Academy. View our admission process, requirements, and enroll your child in our International or Private school programs today.
+   - Keywords: School Admission Cyberjaya, Enroll in Abedeen, International School Registration, Private School Admission, Student Enrollment
+
+4. al-muhtadeen.html (Al-Muhtadeen Program)
+   - Title: Al-Muhtadeen Program | Spiritual Excellence at Abedeen
+   - Description: The Al-Muhtadeen program at Abedeen Academy focuses on spiritual growth, Quranic memorization, and Islamic studies for holistic student development.
+   - Keywords: Al-Muhtadeen, Quran Memorization, Islamic Studies Program, Spiritual Development, Tahfiz Program
+
+5. careers.html (Careers)
+   - Title: Careers at Abedeen | Join Our Academic Team
+   - Description: Explore career opportunities at Abedeen Academy. Join our passionate team of educators and staff dedicated to nurturing the next generation of leaders.
+   - Keywords: Teaching Jobs Cyberjaya, Education Careers, School Jobs Malaysia, Abedeen Academy Careers, Work at Abedeen
+
+6. contact.html (Contact Us)
+   - Title: Contact Us | Abedeen Academy Putrajaya-Cyberjaya
+   - Description: Get in touch with Abedeen Academy. Find our campus location in Cyberjaya, phone numbers, email, and schedule a visit today.
+   - Keywords: Contact Abedeen Academy, School Address Cyberjaya, School Phone Number, Visit Abedeen, Admission Enquiry
+
+7. eyfs.html (Early Years)
+   - Title: Early Years Foundation Stage (EYFS) | Kindergarten at Abedeen
+   - Description: Abedeen's EYFS program provides a nurturing environment for early childhood development, blending play-based learning with Islamic values.
+   - Keywords: EYFS Cyberjaya, Islamic Kindergarten, Early Childhood Education, Preschool Cyberjaya, Kids Learning Program
+
+8. facilities.html (Facilities)
+   - Title: School Facilities | Modern Campus at Abedeen Academy
+   - Description: Explore our modern campus facilities including science labs, libraries, sports areas, and prayer halls designed to support holistic learning.
+   - Keywords: School Facilities, Science Labs, School Library, Sports Facilities, Modern School Campus
+
+9. fees.html (Fees)
+   - Title: School Fees & Investment | Abedeen Academy
+   - Description: Transparent fee structure for Abedeen Academy International and Private schools. View tuition fees and investment details for your child's education.
+   - Keywords: Abedeen Academy Fees, International School Fees Malaysia, Private School Tuition, School Investment, Education Costs
+
+10. international.html (International School)
+    - Title: International School Curriculum (IGCSE) | Abedeen Academy
+    - Description: Abedeen International School offers the Cambridge Curriculum (IGCSE) integrated with Islamic values, preparing students for global success.
+    - Keywords: International School Cyberjaya, Cambridge Curriculum Malaysia, IGCSE School, British Curriculum, Islamic International School
+
+11. language-detail.html (Language Details)
+    - Title: AFNAS & HSK Language Programs | Arabic & Mandarin
+    - Description: Specialized language programs at Abedeen: Arabic for Non-Arabic Speakers (AFNAS) and Hanyu Shuiping Kaoshi (HSK) Mandarin certification.
+    - Keywords: Arabic for Beginners, HSK Mandarin Class, Learn Arabic Malaysia, Mandarin Certification, Language Programs Cyberjaya
+
+12. languages.html (Languages)
+    - Title: Foreign Language Programs | Global Communication Skills
+    - Description: Empowering students with global communication skills. Abedeen Academy offers comprehensive foreign language programs including Arabic, Mandarin, and more.
+    - Keywords: Foreign Languages School, Learn Mandarin, Learn Arabic, Multilingual Education, Language Classes Malaysia
+
+13. privacy.html (Privacy Policy)
+    - Title: Privacy Policy & Terms | Abedeen Academy
+    - Description: Read Abedeen Academy's Privacy Policy and Terms of Use. We are committed to protecting your personal data and ensuring a safe online experience.
+    - Keywords: Abedeen Academy Privacy Policy, School Terms and Conditions, Data Protection Policy, Educational Website Terms
+
+14. private.html (Private School)
+    - Title: Private School (Malaysian Curriculum) | Abedeen Academy
+    - Description: Abedeen Private School follows the Malaysian National Curriculum (KSSR & KSSM) infused with Islamic values, offering a holistic education pathway.
+    - Keywords: Private School Malaysia, Malaysian National Curriculum, KSSR, KSSM, Islamic Private School Cyberjaya
+
+15. progandfac.html (Programmes & Faculties)
+    - Title: Academic Programmes & Faculties | Abedeen Academy
+    - Description: Explore Abedeen's 8 unique faculties including Scholars Programme, World Leaders, Islamic Studies, Languages, STEM, and more.
+    - Keywords: Abedeen Academy Faculties, School Programmes, STEM Education, Islamic Studies, Student Leadership, Holistic Education
+
+16. schedule-tour.html (Schedule Tour)
+    - Title: Schedule a School Tour | Visit Abedeen Academy
+    - Description: Book a tour to visit Abedeen Academy in Cyberjaya. Meet our educators, explore our campus, and experience our unique learning environment.
+    - Keywords: School Tour Cyberjaya, Visit Abedeen Academy, Open Day School, Private School Tour, International School Visit
+
+17. team.html (Our Team)
+    - Title: Our Team & Educators | Abedeen Academy
+    - Description: Meet the dedicated team of educators and staff at Abedeen Academy. Our Cambridge-certified teachers are committed to nurturing world leaders.
+    - Keywords: Abedeen Academy Teachers, International School Faculty, Certified Educators Malaysia, School Staff Cyberjaya
